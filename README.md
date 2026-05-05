@@ -1,0 +1,2 @@
+# Data_driven_decision_making_at_MovieNow
+MovieNow's revenue and customer engagement are not evenly distributed. A small subset of movies, genres, and customer segments drives the majority of activity — and identifying that subset is the key to smarter purchasing, marketing, and expansion decisions.  The analysis set out to either confirm this thesis — in which case the company needs a focused strategy — or disprove it and find that performance is spread broadly, which would call for a different kind of investment.
